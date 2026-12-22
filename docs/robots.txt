@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://hawerjamon.github.io/ai-stock-picker/sitemap.xml
+Sitemap: https://hawerjamon.github.io/freefall/sitemap.xml
