@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hawerjamon.github.io/freefall/"><img src="docs/assets/banner.svg" alt="freefall" width="100%"></a>
+  <a href="https://hawerjamon.github.io/freefall/"><img src="https://github.com/hawerjamon/freefall/raw/main/docs/assets/banner.svg" alt="freefall" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://hawerjamon.github.io/freefall/"><b>⬆ Essential Tutorial Docs</b></a></p>
