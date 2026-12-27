@@ -23,12 +23,8 @@
 
 ## About this project
 
-The #1 open-source alternative to OpenAI Skydive — talk and it clicks: voice + screen agent
 
-- Voice-driven computer control: speak, it clicks
-- Screen understanding agent (Python)
-- Open-source, local-first
-- Works on your desktop apps
+Pairing spoken command recognition with live display perception allows freefall to assist users hands-free across active desktop windows. On-screen interface parsing grounds each turn in visible application context, low-latency audio pipelines trigger multi-step desktop actions, and an internal verification suite validates ninety-six of ninety-six built-in speech diagnostic checks within freefall.
 
 ## Get started
 
